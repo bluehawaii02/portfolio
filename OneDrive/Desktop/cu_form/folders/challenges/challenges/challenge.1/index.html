@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    <title>Document</title>
+</head>
+<body>
+      <div class="nav">
+        <div class="site">
+            <i class='bx  bx-link-alt'  ></i> 
+            <p>devlinks</p>
+        </div>
+        <button class="link-btn">
+            <i class='bx  bx-link'></i>
+            <p>Links</p>
+        </button>
+        <div class="profile-detail">
+          <i class='bx  bx-user-circle'  ></i> 
+          <p>Profile Details</p>
+        </div>
+        <button class="prev">Preview</button>
+      </div>
+    <main class="main">
+        <div class="st-container">
+            <i class="fa-regular fa-circle-user"></i>
+          <button class="con-btn git-btn"><i class="fa-brands fa-github"></i>Github<i class='bx  bx-arrow-right-stroke'  ></i> </button>  
+          <button class="con-btn youtube-btn"><i class='bx  bx-movie-play'  ></i>Youtube <i class='bx  bx-arrow-right-stroke'  ></i> </button>
+          <button class="con-btn linkedin-btn"><i class="fa-brands fa-linkedin"></i>LinkedIn<i class='bx  bx-arrow-right-stroke'  ></i> </button>
+        </div>
+        <div class="nd-container">
+            <div class="start">
+               <h1>customize your links</h1>
+               <p class="p-add">Add/Edit/Remove links below and then share your profile with the whole world!</p>
+               <button class="add-btn">+Add a Link</button>
+            </div>
+            <div class="link-1">
+               <div class="header-st-con">
+                 <p>= Link#1</p>
+                 <p class="remove">Remove</p>
+                </div>
+               <label for="p1-select">Platform</label><br><br>
+               <div class="select" id="p1-select">
+                  <select class="platform-select">
+                   <option value="github"><i class="fa-brands fa-github"></i>Github</option>
+                   <option value="youtube"><i class='bx  bx-movie-play'></i>Youtube</option>
+                   <option value="linkedin"><i class="fa-brands fa-linkedin"></i>LinkedIn</option>
+                  </select>
+               </div>
+               <label for="link">Link</label><br><br>
+               <input id="link" type="link" class="link-input" placeholder="https://example.com">
+            </div>
+            <div class="link-2">
+                <div class="header-nd-con">
+                  <p>= Link#2</p>
+                  <p class="remove">Remove</p>
+                </div>
+               <label for="p2-select">Platform</label><br><br>
+               <div class="select" id="p2-select">
+                  <select class="platform-select">
+                    <option value="github"><i class="fa-brands fa-github"></i>Github</option>
+                    <option value="youtube"><i class='bx  bx-movie-play'></i>Youtube</option>
+                    <option value="linkedin"><i class="fa-brands fa-linkedin"></i>LinkedIn</option>
+                  </select>
+                </div>  
+                <label for="link">Link</label><br><br>
+                <input id="link" type="link" class="link-input" placeholder="https://example.com">
+            </div>
+            <button id="post">POST</button>
+        </div>
+    </main>
+    
+</body>
+</html>

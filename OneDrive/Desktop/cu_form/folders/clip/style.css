@@ -1,0 +1,83 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(200, 200, 200, .9);
+}
+
+.box{
+    width: 300px;
+    height: 300px;
+    background: url(fitness.jpg);
+    background-position: center;
+    background-size: cover ;
+    clip-path: path("M 0 120 A 20 20 0 0 1 20 100 L 90 100 A 10 10 0 0 0 100 90 L 100 30 A 50 29 0 0 1 130 0 L 270 0 A 30 30 0 0 1 300 30 L 300 200 A 20 20 0 0 1 280 225 L 180 225 A 20 20 0 0 0 160 250 L 160 280 A 20 20 0 0 1 140 300 L 20 300 A 20 20 0 0 1 0 280 L 0 120 Z");
+}
+.main{
+    width: 350px;
+    aspect-ratio: 1;
+}
+
+button{
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(to right, rgba(247, 10, 255, 0.9), rgba(100, 100, 255, .9));
+    color: rgba(255, 255, 255, .9);
+    font-size: 20px;
+}
+
+/* span{
+    position:absolute;
+    background:rgba(255, 255, 255, .9);
+    transform: skew(30deg);
+} */
+
+.left-right{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    overflow-x: hidden;
+}
+li{
+    list-style-type: none;
+    border: none;
+    background-color: rgba(50, 50, 50, .4);
+    color: rgba(255, 255, 255, .9);
+    padding: 10px;
+}
+.top, .bottom{
+    position:relative;
+    animation: scroll-inline 30s linear infinite;
+}
+@keyframes scroll-inline{
+    to{
+
+    }
+}
+.par-1{
+    margin-inline: 40px;
+    animation:fade-in linear;
+    animation-timeline: view();
+    animation-range-start:50px;
+    animation-range-end: 40%;
+}
+@keyframes fade-in{
+    0%{
+        opacity: .5;
+        scale: .4;
+    }
+    100%{
+        opacity: 1;
+        scale: 1;
+    }
+}
+.par-1 p{
+    font-size: 20px;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}

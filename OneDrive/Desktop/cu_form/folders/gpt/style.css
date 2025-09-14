@@ -1,0 +1,99 @@
+body{
+    background-color: rgba(15, 16, 15, .9);
+    color: rgba(255, 255, 255, .9);
+    font-size: 20px;
+}
+#flex-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:10px;
+    margin-top: 10px;
+}
+#chat{
+    margin-right: auto;
+}
+#login-btn{
+    background-color: rgba(255, 255, 255, .9);
+    border-radius: 30px;
+    border: none;
+    height: 30px;
+    width: 60px;
+    cursor: pointer;
+}
+#signup-btn{
+    background-color: rgba(30, 30, 30, .3);
+    color: rgba(255, 255, 255, .9);
+    border: 2px solid rgba(100, 100, 100, .9);
+    height: 30px;
+    border-radius: 30px;;
+}
+#main-container{
+    display: grid;
+    justify-content: center;
+    align-self: center;
+    margin-top: 70px;
+}
+#input-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#input-feild{
+    background-color: rgba(50, 50, 50, .9);
+    border:1px solid rgba(120, 120, 120, .9);
+    border-radius: 20px;
+    width:43%;
+    font-size: 15px;
+    padding-left: 10px;
+    padding-right: auto;
+    padding-bottom: 30px;
+    padding-top: 10px;
+    color: rgba(255, 255, 255, .9)
+}
+#in-input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+#search-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(120, 120, 120, .9);
+    border-radius: 20px;
+    height: 30px;
+    width: 70px;
+    color: rgba(120, 120, 120, .9);
+    font-size:15px;
+    margin-top: -40px;
+    background-color: rgba(50, 50, 50, .9);
+}
+#attach-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(120, 120, 120, .9);
+    border-radius: 20px;
+    height: 30px;
+    width: 70px;
+    color: rgba(120, 120, 120, .9);
+    font-size: 15px;
+    margin-top: -40px;
+    background-color: rgba(50, 50, 50, .9);
+
+}
+#reason-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(120, 120, 120, .9);
+    border-radius: 20px;
+    height: 30px;
+    width: 70px;
+    color: rgba(120, 120, 120, .9);
+    font-size: 15px;
+    margin-top: -40px;
+    background-color: rgba(50, 50, 50, .9);
+}

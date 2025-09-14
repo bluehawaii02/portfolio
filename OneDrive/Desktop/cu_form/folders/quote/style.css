@@ -1,0 +1,38 @@
+body{
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 50px;
+}
+a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, .9);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif
+}
+button{
+    background-color:azure;
+    padding: 10px;
+    position: relative;
+    border: none;
+    transform: skew(60deg, -20deg) rotate(-8deg);
+    width: 150px;
+    box-shadow: rgba(0, 0, 0, .9) -15px 10px 10px;
+    right: -10px;
+    bottom: -10px;
+}
+button:hover{
+    scale: 1.2;
+    background-color: rgba(70, 70, 70, .2);
+    z-index: 2;
+}
+.nav{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+}

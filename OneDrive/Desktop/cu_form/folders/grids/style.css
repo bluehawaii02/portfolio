@@ -1,0 +1,99 @@
+body{
+    background-color:#f7fafa;
+    margin: 0;
+    padding: 0;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: 1fr 3fr 3fr 3fr;
+    grid-template-rows: 0.6fr 1fr 1fr 1fr 1fr 0.8fr;
+    gap: 0px;
+    height: 100vh;
+    grid-template-areas: 
+        "header header header header"
+        "nav main main main"
+        "nav main main main"
+        "nav main main main"
+        "nav main main main"
+        "footer footer footer footer";
+}
+.header{
+    grid-area: header;
+    background-color: #0f8ab3;
+    justify-items: center;
+    align-content: center;
+    box-shadow: #00000034 10px 10px 10px 10px;
+    z-index: 1;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.267);
+    height: 100px;
+}
+h1{
+    font-size: 60px;
+    font-family: 'Courier New', Courier, monospace;
+    text-shadow:
+        0 0 5px #fff,
+        0 0 10px #fff,
+        0 0 20px #f0f,
+        0 0 30px #f0f,
+        0 0 40px #f0f,
+        0 0 50px #f0f,
+        0 0 60px #f0f;
+    color: white;
+    margin-bottom: 20px;
+}
+ul li {
+    list-style-type: none;
+    border: 1px solid rgba(0, 0, 0, 0.267);
+    border-radius: 5px;
+    background-color: rgba(58, 196, 196, 0.9);
+    padding: 5px;
+    margin: 5px;
+    width: 150px;
+}
+ul li:hover{
+    background-color: rgba(20, 255, 255, 0.9);
+    transition: 0.3s;
+}
+ul li a{
+    text-decoration: none;
+    color: #020207;
+    margin-right: 10px;
+    
+}
+.nav{
+    grid-area: nav;
+    background-color: rgba(0, 156, 157, .9);
+}
+.main{
+    grid-area: main;
+    background-color: rgba(255, 255, 255, .9);
+    padding :10px;
+    overflow-y: auto;
+}
+.footer{
+    grid-area: footer;
+    background-color: rgba(2, 206, 145, 0.774);
+    font-size: 20px;
+    text-align: center;
+    padding-top: 25px;
+    height: 100px;
+}
+img{
+    width: 570px;
+    height: 200px;
+    align-self: center;
+    justify-self: center;
+    
+}
+.nav ul li:last-child{
+        margin-top: auto;
+}
+h2{
+    position:relative;
+}
+.nav ul li{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}

@@ -1,0 +1,51 @@
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-image: url('login-back.jpg');
+    background-size: cover;
+    backdrop-filter: blur(5px);
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    width: 70%;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    height: 80%;
+    margin-inline: 20px;
+}
+.form{
+    height: 95%;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+    align-items: flex-start;
+}
+.side-form{
+    height: 100%;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgba(0, 0, 0, .9);
+    font-size: 25px;
+    font-weight: bold;
+    font-family:'Times New Roman', Times, serif;
+}
+.form a{
+    margin-top: auto;
+}
+.on-shop{
+    width: 70%;
+    height: 100%;
+    clip-path: polygon(46% 0, 33% 41%, 100% 40%, 100% 58%, 34% 59%, 45% 100%, 34% 89%, 0 51%, 30% 17%);
+}
